@@ -32,6 +32,3 @@ Update the database settings in `DBConnect.java` before running the project.
 3. Update database credentials in `DBConnect.java`
 4. Run `HelloApplication`
 
-## Notes
-- The `target` folder is generated automatically after build
-- It should not be uploaded as part of the source code# library-management-system-javafx
